@@ -6,7 +6,7 @@ The chosen theme is stored in localStorage, so the preference is saved across se
 
 ---
 
-## ✨ Features
+## ✨ Featuress
 
 - 🌍 Detects system theme preference (prefers-color-scheme)
 
